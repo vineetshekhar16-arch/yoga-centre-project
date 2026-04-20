@@ -1,0 +1,136 @@
+/* GLOBAL */
+body {
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  background-color: #f8f9fa;
+}
+
+/* LAYOUT FIX (FOOTER ISSUE SOLVED) */
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+.main-content {
+  flex: 1;
+}
+
+/* HERO SECTION */
+.hero-section {
+  height: 65vh;
+  background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+              url('../images/yoga1.jpg') center/cover no-repeat;
+}
+/* CARDS */
+.card {
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+  background: rgba(255,255,255,0.9);
+  transition: 0.3s;
+  border: none;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+/* BUTTONS */
+.btn {
+  transition: 0.3s;
+  font-weight: 500;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+  opacity: 0.95;
+}
+
+/* PREMIUM PLAN HIGHLIGHT */
+.border-warning {
+  box-shadow: 0 0 25px rgba(255,193,7,0.6);
+}
+
+/* SECTION SPACING */
+section {
+  padding: 70px 0;
+}
+
+/* TESTIMONIAL TEXT */
+small {
+  color: #6c757d;
+}
+
+/* FOOTER LINKS */
+footer a {
+  color: #ccc;
+  transition: 0.3s;
+}
+
+footer a:hover {
+  color: #ffc107;
+}
+
+.dashboard-card {
+    border-radius: 15px;
+    border: none;
+    transition: 0.3s;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.dashboard-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.dashboard-card i {
+    transition: 0.3s;
+}
+
+.dashboard-card:hover i {
+    transform: scale(1.2);
+}
+
+.footer-link {
+    color: #ccc;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-link:hover {
+    color: #ffc107;
+    padding-left: 5px;
+}
+
+.list-group-item {
+    border-radius: 10px;
+    margin-bottom: 8px;
+    transition: 0.3s;
+}
+
+.list-group-item:hover {
+    background: #f8f9fa;
+    transform: translateX(5px);
+}
+
+@media(max-width:768px){
+    .card{
+        margin-bottom:15px;
+    }
+
+    h2{
+        font-size:20px;
+    }
+}
+
+.team-bg {
+    max-width: 600px;
+    width: 100%;
+    display: block;
+    margin: 0 auto;
+    opacity: 0.9;
+}

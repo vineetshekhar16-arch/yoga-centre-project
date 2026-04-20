@@ -1,0 +1,13 @@
+# Database config (IMPORTANT)
+config/db.php
+
+# Environment files
+.env
+
+# Node / PHP libs (future use)
+node_modules/
+vendor/
+
+# System files
+.DS_Store
+Thumbs.db
