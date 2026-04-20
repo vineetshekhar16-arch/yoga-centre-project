@@ -33,3 +33,23 @@ A full-stack web application for managing yoga sessions, diet plans, and user fi
 - Version Control: Git & GitHub
 
 ---
+
+## 🔐 Security
+
+- Password hashing implemented
+- Sensitive files protected using `.gitignore`
+
+---
+
+## 👨‍💻 Author
+
+**Vineet Shekhar**
+**Prakher Verma**
+
+---
+
+## ⭐ Note
+
+This project is developed as part of academic practical and demonstrates full-stack development concepts.
+
+---
